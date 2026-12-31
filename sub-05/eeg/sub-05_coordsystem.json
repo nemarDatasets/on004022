@@ -1,0 +1,5 @@
+{
+  "EEGCoordinateSystem": "Other",
+  "EEGCoordinateUnits": "n/a",
+  "EEGCoordinateSystemDescription": "Positions on a sphere of radius 1, no physical unit; the source does not name the system. Electrode positions in the paired electrodes.tsv were preserved unchanged from the source dataset."
+}
