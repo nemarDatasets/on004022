@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal EEG and fNIRS Biosignal Acquisition during Motor Imagery Tasks in Patients with Orthopedic Impairment",
-  "description": "Raw multimodal recordings of 18-channel EEG and functional near-infrared spectroscopy (fNIRS) from seven participants with orthopedic impairment performing motor imagery tasks. Each participant completed three sessions of 40 trials, with four motor imagery tasks (reach, twist, lift, grasp) presented in random order. The dataset supports research on multimodal brain-computer interfaces for people with motor impairments.",
-  "methods_description": "Each trial began with a 3 s fixation cross, followed by a 4 s visual cue and 3 s of a gray ready screen to eliminate afterimages. Participants then performed the imagined movement for 5 s. Each of the three sessions comprised 40 trials with four motor imagery tasks in random order.",
+  "description": "This dataset contains raw 18-channel EEG and functional near-infrared spectroscopy (fNIRS) recordings from seven participants with orthopedic impairment performing motor imagery. Each participant completed three sessions of 40 trials. Trials presented four motor imagery tasks (reach, grasp, lift, twist) in random order, each with a fixation, a visual cue, a ready period and 5 s of imagined movement. The NEMAR rehost adds BIDS-compliant events, electrode and coordinate system sidecars.",
+  "methods_description": "Simultaneous EEG (18 channels, 500 Hz) and fNIRS were recorded over three sessions of 40 trials. Each trial had a 3 s fixation cross, a 4 s visual cue, 3 s of a ready screen, and 5 s of motor imagery of reach, grasp, lift or twist movements.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -31,10 +31,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Electroencephalography"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared"
+      "term": "multimodal"
     }
   ],
   "related_identifiers": [
@@ -68,8 +65,7 @@
     ".mat",
     ".md",
     ".set",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "82718dd30da5fff3e627021f515abe47585ee3ac270e56fc45206ea302b9e77d"
+  "source_hash": "bed46aa4ff040c3dfe8d067b702335eded32ca519e77b668a2a468d7fd28647e"
 }
