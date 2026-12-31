@@ -1,2 +1,9 @@
+1.0.2 2026-12-30
+  - electrodes.tsv: one table per subject instead of one per run, 7 for EEG and 7 for fNIRS; the three tables of each subject were identical. The 42 published files are kept byte for byte under sourcedata/ at the same paths.
+  - 7 sub-*/eeg/*_coordsystem.json: new. Positions on a sphere of radius 1, no physical unit; the source does not name the system.
+  - 21 sub-*/eeg/*_events.tsv and task-motorimagery_events.json: new; the 243 events of each recording, taken from its .set file.
+  - .bidsignore: the fNIRS folders and two root files are written so that the validator skips them.
+  - dataset_description.json: BIDSVersion 1.0.2 -> 1.11.1; the empty fields Acknowledgements, HowToAcknowledge and Funding removed; Version 1.0.0 -> 1.0.2.
+  - README.md: new section "NEMAR curation changes" at the end. No recording changed.
 1.0.0 2022-02-14
   - Review purpose for journal paper submission
